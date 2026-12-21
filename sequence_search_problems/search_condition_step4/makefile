@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -Wall -Wextra -Wconversion -Wshadow -Wformat=2 -Wundef -Wstrict-prototypes -Wmissing-prototypes -Werror
+CFLAGS = -Wall -Wextra -Wpedantic -Werror
 TARGET = main
 SRCS = main.c
 OBJS = $(SRCS:.c=.o)
@@ -26,10 +26,10 @@ check:
 	--suppress=checkersReport \
 	$(SRCS) $(SRCS:.c=.h)
 
-debug: CFLAGS = -fsanitize=address,undefined -g -Wall -Wextra -Wconversion -Wshadow -Wformat=2 -Wundef -Wstrict-prototypes -Wmissing-prototypes -Werror
+debug: CFLAGS = -fsanitize=address,undefined -g -Wall -Wextra -Wpedantic -Werror
 debug: $(TARGET)
 
-release: CFLAGS = -Wall -Wextra -Wconversion -Wshadow -Wformat=2 -Wundef -Wstrict-prototypes -Wmissing-prototypes -Werror -DNDEBUG
+release: CFLAGS = -Wall -Wextra -Wpedantic -Werror -DNDEBUG
 release: $(TARGET)
 
 $(TARGET): $(OBJS)
