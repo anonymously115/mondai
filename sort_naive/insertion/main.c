@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-static void print(size_t n, const int A[n]) {
+void print(size_t n, const int A[n]) {
 	for (size_t i = 0; i < n; i++) {
 		if (i) putchar(' ');
 		printf("%d", A[i]);
@@ -8,7 +8,7 @@ static void print(size_t n, const int A[n]) {
 	puts("");
 }
 
-static void insertion_sort(size_t n, int A[n]) {
+void insertion_sort(size_t n, int A[n]) {
 	for (size_t i = 1; i < n; i++) {
 		int x = A[i];
 		size_t j = i;

@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-static void print(size_t n, const int A[n]) {
+void print(size_t n, const int A[n]) {
 	for (size_t i = 0; i < n; i++) {
 		if (i) putchar(' ');
 		printf("%d", A[i]);
@@ -8,13 +8,13 @@ static void print(size_t n, const int A[n]) {
 	puts("");
 }
 
-static void swap(int *a, int *b) {
+void swap(int *a, int *b) {
 	int c = *a;
 	*a = *b;
 	*b = c;
 }
 
-static void bubble_sort(size_t n, int A[n]) {
+void bubble_sort(size_t n, int A[n]) {
 	for (size_t i = 0; i < n - 1; i++) {
 		for (size_t j = n - 1; j > i; j--) {
 			if (A[j - 1] > A[j]) {
