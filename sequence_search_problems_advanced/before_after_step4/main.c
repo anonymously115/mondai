@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int* search(size_t n, const int A[n], size_t m, const int B[m]) {
+int* search(size_t n, int A[n], size_t m, const int B[m]) {
 	for (size_t i = 0; i <= n - m; i++) {
 		for (size_t j = 0; j <= m; j++) {
 			if (j == m) {

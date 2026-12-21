@@ -1,0 +1,1 @@
+main global:[END] call:[fgets,filter,getchar,parse_element,parse_size,perror,printf,sizeof,strchr,sum,while] noreturn:[perror,while]

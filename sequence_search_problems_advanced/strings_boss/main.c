@@ -5,7 +5,7 @@
 int main(void) {
 	size_t N, M, K;
 	int x;
-	scanf("%zu %zu %zu %d", &N, &M, &K, x);
+	scanf("%zu %zu %zu %d", &N, &M, &K, &x);
 	K -= 1;
 	char S[N][4 * M];
 	int A[N][M];

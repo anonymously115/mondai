@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<analyzerinfo hash="10893161540811100733">
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="main.c" line="2" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdlib.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="main.c" line="3" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="util.h" line="3" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdbool.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdbool.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="util.h" line="4" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="main.c" line="6" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;errno.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;errno.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="main.c" line="7" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdbool.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdbool.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="parser.h" line="3" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="parser.h" line="4" column="2"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="parser.h:6:6" call-funcname="parse_size" call-argnr="1" file="main.c" line="37" col="2" call-argexpr="s" call-argvaluetype="7" call-argvalue="6" call-argvalue-ufr="0"/><function-call call-id="parser.h:6:6" call-funcname="parse_size" call-argnr="2" file="main.c" line="37" col="2" call-argexpr="&amp;N" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="parser.h:8:6" call-funcname="parse_element" call-argnr="1" file="main.c" line="44" col="3" call-argexpr="s" call-argvaluetype="7" call-argvalue="9" call-argvalue-ufr="0"/><function-call call-id="util.h:12:6" call-funcname="sum" call-argnr="3" file="main.c" line="55" col="10" call-argexpr="&amp;s" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="util.h:12:6" call-funcname="sum" call-argnr="3" file="main.c" line="55" col="10" call-argexpr="s" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="CheckUnusedFunctions">
+    <functiondecl file="main.c" functionName="main" lineNumber="31" column="5"/>
+    <functioncall functionName="EOF"/>
+    <functioncall functionName="NULL"/>
+    <functioncall functionName="fgets"/>
+    <functioncall functionName="filter"/>
+    <functioncall functionName="getchar"/>
+    <functioncall functionName="is_5_or_more"/>
+    <functioncall functionName="parse_element"/>
+    <functioncall functionName="parse_size"/>
+    <functioncall functionName="perror"/>
+    <functioncall functionName="printf"/>
+    <functioncall functionName="stdin"/>
+    <functioncall functionName="strchr"/>
+    <functioncall functionName="sum"/>
+  </FileInfo>
+</analyzerinfo>

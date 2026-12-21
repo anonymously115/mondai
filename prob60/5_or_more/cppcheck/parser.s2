@@ -1,0 +1,2 @@
+parse_size call:[chomp,parse_ulong,strcpy,strlen]
+parse_element call:[chomp,parse_int,strcpy,strlen]

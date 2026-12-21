@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<analyzerinfo hash="14923341469471876428">
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;ctype.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;ctype.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="parser.c" line="1" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="parser.c" line="2" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;errno.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;errno.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="parser.c" line="3" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdbool.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdbool.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="parser.h" line="3" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="parser.h" line="4" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stddef.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="util.h" line="3" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdbool.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdbool.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="util.h" line="4" column="2"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="util.h:8:6" call-funcname="parse_ulong" call-argnr="2" file="parser.c" line="15" col="18" call-argexpr="&amp;m" call-argvaluetype="7" call-argvalue="8" call-argvalue-ufr="0"/><function-call call-id="util.h:10:6" call-funcname="parse_int" call-argnr="2" file="parser.c" line="34" col="16" call-argexpr="&amp;b" call-argvaluetype="7" call-argvalue="4" call-argvalue-ufr="0"/><function-call call-id="util.h:10:6" call-funcname="parse_int" call-argnr="2" file="parser.c" line="34" col="16" call-argexpr="b" call-argvaluetype="4" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="CheckUnusedFunctions">
+    <functiondecl file="parser.c" functionName="parse_size" lineNumber="7" column="6"/>
+    <functiondecl file="parser.c" functionName="parse_element" lineNumber="26" column="6"/>
+    <functioncall functionName="EINVAL"/>
+    <functioncall functionName="ERANGE"/>
+    <functioncall functionName="chomp"/>
+    <functioncall functionName="false"/>
+    <functioncall functionName="parse_int"/>
+    <functioncall functionName="parse_ulong"/>
+    <functioncall functionName="strcpy"/>
+    <functioncall functionName="strlen"/>
+    <functioncall functionName="true"/>
+  </FileInfo>
+</analyzerinfo>
