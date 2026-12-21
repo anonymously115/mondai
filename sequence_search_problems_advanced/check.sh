@@ -1,3 +1,4 @@
+mkdir -p cppcheck
 cppcheck \
 --enable=all \
 --check-level=exhaustive \
@@ -7,6 +8,7 @@ cppcheck \
 --platform=unix64 \
 --library=std.cfg \
 --std=c11 \
+--cppcheck-build-dir=cppcheck \
 -j $(nproc) \
 -I . \
 -DNDEBUG \
@@ -14,3 +16,4 @@ cppcheck \
 --suppress=missingIncludeSystem \
 --suppress=checkersReport \
 */*.c
+rm -r cppcheck
