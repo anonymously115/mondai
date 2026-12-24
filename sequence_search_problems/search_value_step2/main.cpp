@@ -3,6 +3,8 @@
 #include <algorithm>
 using namespace std;
 
+void solve(const vector<int>&, int);
+
 int main(void) {
 	size_t N;
 	cin >> N;
@@ -12,12 +14,15 @@ int main(void) {
 	}
 	int k;
 	cin >> k;
+	solve(A, k);
+	return 0;
+}
+
+void solve(const vector<int> &A, int k) {
 	auto it = find(A.rbegin(), A.rend(), k);
 	if (it == A.rend()) {
 		cout << 0 << endl;
 	} else {
-		cout << N - (it - A.rbegin()) << endl;
+		cout << A.size() - (it - A.rbegin()) << endl;
 	}
-
-	return 0;
 }

@@ -3,6 +3,8 @@
 #include <algorithm>
 using namespace std;
 
+void solve(const vector<int>&, int);
+
 int main(void) {
 	size_t N;
 	cin >> N;
@@ -12,6 +14,10 @@ int main(void) {
 	}
 	int k;
 	cin >> k;
-	cout << count(A.begin(), A.end(), k) << endl;
+	solve(A, k);
 	return 0;
+}
+
+void solve(const vector<int> &A, int k) {
+	cout << count(A.begin(), A.end(), k) << endl;
 }

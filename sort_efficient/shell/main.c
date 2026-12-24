@@ -15,7 +15,7 @@ void insertion_sort(size_t n, int A[n], size_t h) {
 	printf("%u\n", num_of_move);
 }
 
-void shell_sort(size_t n, int A[n], size_t k, size_t H[]) {
+void shell_sort(size_t n, int A[n], size_t k, const size_t H[]) {
 	for (size_t i = 0; i < k; i++) {
 		insertion_sort(n, A, H[i]);
 	}

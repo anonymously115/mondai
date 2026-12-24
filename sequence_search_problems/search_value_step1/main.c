@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+void solve(size_t, const int[], int);
+
 int main(void) {
 	size_t N;
 	scanf("%zu", &N);
@@ -9,13 +11,16 @@ int main(void) {
 	}
 	int k;
 	scanf("%d", &k);
-	size_t idx = 0;
-	for (size_t i = 0; i < N; i++) {
+	solve(N, A, k);
+	return 0;
+}
+
+void solve(size_t n, const int A[], int k) {
+	for (size_t i = 0; i < n; i++) {
 		if (A[i] == k) {
-			idx = i + 1;
-			break;
+			printf("%zu\n", i + 1);
+			return;
 		}
 	}
-	printf("%zu\n", idx);
-	return 0;
+	printf("%d\n", -1);
 }
