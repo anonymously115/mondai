@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include <inttypes.h>
 
 int cmp(const void *a, const void *b) {
@@ -12,6 +13,7 @@ int main(void) {
 	size_t N;
 	scanf("%zu", &N);
 	int64_t A[N], B[N], C[N];
+	memset(C, 0, sizeof(C));
 	for (size_t i = 0; i < N; i++) {
 		scanf("%" SCNi64 " %" SCNi64 " %" SCNi64, &A[i], &B[i], &C[i]);
 	}

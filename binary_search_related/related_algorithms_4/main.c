@@ -53,14 +53,14 @@ int main(void) {
 	Frac mid = { 1, 1 };
 	while (true) {
 		mid = middle(&left, &right);
-		int Z[N];
+		int D[N];
 		for (size_t i = 0; i < N; i++) {
-			Z[i] = (int) Y[i] * (int) mid.denom - (int) X[i] * (int) mid.num;
+			D[i] = (int) Y[i] * (int) mid.denom - (int) X[i] * (int) mid.num;
 		}
-		qsort(Z, N, sizeof(Z[0]), cmp);
+		qsort(D, N, sizeof(D[0]), cmp);
 		int sum = 0;
 		for (size_t i = 0; i < M; i++) {
-			sum += Z[i];
+			sum += D[i];
 		}
 		if (sum < 0) {
 			right = mid;
