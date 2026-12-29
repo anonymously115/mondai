@@ -29,7 +29,7 @@ Frac reduce(Frac *frac) {
 	return *frac;
 }
 
-Frac middle(const Frac *frac0, const Frac *frac1) {
+Frac mediant(const Frac *frac0, const Frac *frac1) {
 	Frac frac = { frac0->num + frac1->num, frac0->denom + frac1->denom };
 	return reduce(&frac);
 }
@@ -45,7 +45,7 @@ int main(void) {
 	Frac right = { 1, 0 };
 	Frac mid = { 1, 1 };
 	while (true) {
-		mid = middle(&left, &right);
+		mid = mediant(&left, &right);
 		int D[N];
 		for (size_t i = 0; i < N; i++) {
 			D[i] = (int) Y[i] * (int) mid.denom - (int) X[i] * (int) mid.num;
