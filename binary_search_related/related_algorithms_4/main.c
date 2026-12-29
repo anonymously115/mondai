@@ -8,12 +8,6 @@ typedef struct Frac {
 	unsigned denom;
 } Frac;
 
-bool compare(const Frac *a, const Frac *b) {
-	uintmax_t x = (uintmax_t) a->num * b->denom;
-	uintmax_t y = (uintmax_t) b->num * a->denom;
-	return x < y;
-}
-
 int cmp(const void *a, const void *b) {
 	int x = *(int*) a;
 	int y = *(int*) b;
@@ -44,7 +38,6 @@ int main(void) {
 	size_t N, M;
 	scanf("%zu %zu", &N, &M);
 	unsigned X[N], Y[N];
-	// Frac F[N];
 	for (size_t i = 0; i < N; i++) {
 		scanf("%u %u", &X[i], &Y[i]);
 	}
