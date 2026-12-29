@@ -1,0 +1,2 @@
+main.a1:::main.c
+main.a2:NDEBUG=1::main.c

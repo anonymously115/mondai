@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<analyzerinfo hash="9334258505053028185">
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdio.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="main.c" line="1" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;stdint.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;stdint.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="main.c" line="2" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;string.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="main.c" line="3" column="2"/>
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;limits.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;limits.h&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="main.c" line="4" column="2"/>
+        </error>
+  <FileInfo check="ctu">
+<function-call call-id="main.c:34:10" call-funcname="_minimum" call-argnr="4" file="main.c" line="41" col="22" call-argexpr="l" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0">
+  <path file="main.c" line="46" col="27" info="Calling function &apos;_minimum&apos;, 4th argument &apos;0&apos; value is 0"/>
+</function-call><function-call call-id="main.c:34:10" call-funcname="_minimum" call-argnr="4" file="main.c" line="46" col="17" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/><function-call call-id="main.c:34:10" call-funcname="_minimum" call-argnr="6" file="main.c" line="46" col="17" call-argexpr="0" call-argvaluetype="0" call-argvalue="0" call-argvalue-ufr="0"/>  </FileInfo>
+  <FileInfo check="Null pointer">
+    <unsafe-usage my-id="main.c:24:6" my-argnr="2" my-argname="S" file="main.c" line="27" col="2" value="0"/>
+  </FileInfo>
+  <FileInfo check="CheckUnusedFunctions">
+    <functiondecl file="main.c" functionName="floor_log2" lineNumber="6" column="9"/>
+    <functiondecl file="main.c" functionName="ceil_log2" lineNumber="13" column="9"/>
+    <functiondecl file="main.c" functionName="min" lineNumber="20" column="10"/>
+    <functiondecl file="main.c" functionName="update" lineNumber="24" column="6"/>
+    <functiondecl file="main.c" functionName="_minimum" lineNumber="34" column="10"/>
+    <functiondecl file="main.c" functionName="minimum" lineNumber="45" column="10"/>
+    <functiondecl file="main.c" functionName="main" lineNumber="49" column="5"/>
+    <functioncall functionName="_minimum"/>
+    <functioncall functionName="ceil_log2"/>
+    <functioncall functionName="floor_log2"/>
+    <functioncall functionName="memcpy"/>
+    <functioncall functionName="memset"/>
+    <functioncall functionName="min"/>
+    <functioncall functionName="minimum"/>
+    <functioncall functionName="printf"/>
+    <functioncall functionName="scanf"/>
+    <functioncall functionName="update"/>
+  </FileInfo>
+</analyzerinfo>

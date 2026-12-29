@@ -1,0 +1,7 @@
+floor_log2 call:[floor_log2] noreturn:[floor_log2]
+ceil_log2 call:[floor_log2] noreturn:[floor_log2]
+min
+update call:[ceil_log2,min] noreturn:[min]
+_minimum call:[_minimum,min] noreturn:[min]
+minimum call:[_minimum,ceil_log2] noreturn:[_minimum]
+main call:[ceil_log2,memcpy,memset,min,minimum,printf,scanf,sizeof,update] noreturn:[min,printf,scanf,update]
